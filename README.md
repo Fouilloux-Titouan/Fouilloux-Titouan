@@ -2,7 +2,7 @@
 
 🎓 **Computer Engineering Student (1A) at ENSEIRB-MATMECA**  
 🔐 **Cybersecurity & Systems Security Enthusiast**  
-🔍 **Looking for a 1 to 2-month Assistant Engineer Internship in Cybersecurity** *(Starting May 17, 2027)*.
+🔍 **Looking for a 1 to 2-month Assistant Engineer Internship in Cybersecurity** *(Starting July 2027)*.
 📍 Bordeaux, France  
 
 ____
